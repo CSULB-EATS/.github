@@ -38,8 +38,8 @@ A curated collection of project templates and reference implementations intended
 
 | Project | Description | Primary Stack |
 |---------|-------------|---------------|
-| **Micromouse** | Autonomous robot navigating a 16×16 cell maze, featuring flood-fill path planning, IR sensor fusion, and PID motor control | `C` · `C++` · `ARM Cortex-M` |
-| **Sumobots** | Autonomous combat robotics platform with real-time decision logic, custom hardware, and drivetrain control | `C` · `C++` · `STM32` |
+| **Micromouse** | Autonomous robot navigating a 16×16 cell maze, featuring flood-fill path planning, IR sensor fusion, and PID motor control | `C` · `C++` · `STM32` |
+| **Sumobots** | Autonomous combat robotics platform with real-time decision logic, custom hardware, and drivetrain control | `C` · `C++` · `Arduino` |
 | **Peripheral Drivers** | Reference implementations for I²C, SPI, UART, and ADC interfaces | `C` · `STM32` · `Arduino` |
 
 Additional repositories contain **archived projects from previous academic years**, preserved as learning references and historical documentation.
